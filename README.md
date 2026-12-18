@@ -1,6 +1,6 @@
 ### Hi, I'm Jason 👋
 
-I'm a senior full-stack developer. I love building products end to end: discovering a problem, learning what influences it, then designing, building, and iterating on a solution. I do my best work around ambitious, honest people I can learn from.
+I'm a senior full-stack developer. I love building products end to end: discovering a problem, digging into why it happens, then designing, building, and iterating on a solution. I do my best work around ambitious, honest people I can learn from.
 
 I fell in love with Django in 2015 and never really left. I prefer boring, dependable technology (the kind with few surprises), and I go low-level when a problem needs it, like telephony switches, kernel patches, and embedded hardware.
 
